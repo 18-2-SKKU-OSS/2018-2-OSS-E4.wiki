@@ -11,20 +11,3 @@
 유지수, alji7@naver.com  
 
 최성영, tjddud3345@naver.com  
-
-* * *
-## OSS E4 11/13 실습 (WordPress 설치)
-  
-- https://melrose98.wordpress.com
-
-- 설치 시 발생한 문제: 리눅스 터미널에서 명령어로 설치하는 과정에서 계속 원인모를 에러가 발생하였음. 
-
-- 해결방안: WordPress 사이트에 접속해서 설치함.
-
-- 실습 시 이슈: 
-  * 리눅스 server setting (LAMP+WordPress) 과정에서 오류가 발생하여서 직접 WordPress 사이트에 접속하여 설치하였음. 
-  * 프로젝트 주제를 ‘CockroachDB document 한국어 번역’으로 정했음. 
-
-- 제안사항: 다른 팀들에서도 오류가 많이 발생한 것으로 보아 터미널 설치 과정에 문제가 있었던 것으로 파악됨. 다음 학기부터는 바로 WordPress사이트에 접속하여 설치하는 것도 괜찮을 거 같음. 
-
-
