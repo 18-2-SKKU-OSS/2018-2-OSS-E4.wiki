@@ -15,15 +15,15 @@
 ## OSS E4 11/27 실습
 
 1. 커뮤니티 활동 계획 대비 진행상황 정리
-- 팀의 Github Page 추가 보완 o<br>
-. 팀/팀원 소개 및 활동 정리<br>
-. 참여 프로젝트 소개 및 활동<br>
-. WordPress 구축 및 연계 등
+- 팀의 Github Page 추가 보완 o
+  * 팀/팀원 소개 및 활동 정리
+  * 참여 프로젝트 소개 및 활동
+  * WordPress 구축 및 연계 등
 - 활동내역과 관련 문서 정리 (Wiki) o
 - Pulse(Pull Request, Issiue 작성 확인), Graph(저장소 관련 통계정보)
 - 참여 커뮤니티 활동 o<br>
-. Fork 하기<br>
-. 관련 프로젝트 Watch 하기
+  * Fork 하기<br>
+  * 관련 프로젝트 Watch 하기
 - 이슈 관리 x
 - 번역 진행 관리 x
 - 문서관리 (위키, 링크, 이슈 활용) x
