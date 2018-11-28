@@ -11,3 +11,9 @@
 유지수 / RyouJisu / alji7@naver.com  
 
 최성영/ tjddud3345 / tjddud3345@naver.com  
+
+***
+
+## About Project
+- Clone files from <CockroachDB>(https://github.com/cockroachdb/docs)
+- Pull-request to <CockroachDB>-"translate_ko"(https://github.com/hueypark/docs/tree/translate-ko)
