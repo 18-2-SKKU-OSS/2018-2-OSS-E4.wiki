@@ -8,6 +8,10 @@
 1. cockroach-commands.md
 2. alter-database.md
 3. manual-deployment.md
+#### `serin16`
+> 번역
+1. demo-data-replication.md
+2. demo-fault-tolerance-and-recovery.md
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다.
@@ -17,5 +21,5 @@
 5. HueyPark의 번역 예시를 따르면 '--합니다' 체를 사용한다. <---by melrose98 (Yang Ju Won)
 
    또한 명령어 문장의 경우 '--십시오' 체를 사용한다.
-
+6. 같은 카테고리(e.g. Explore Feature)에 있는 문서의 경우 중복되는 부분이 있으므로 통일성있게 번역하면 좋을 것 같다. <--by serin16
 
