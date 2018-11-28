@@ -3,7 +3,7 @@
 ***
 2018-11-28 (Wed)
 
-`Taeeunn` 
+#### `Taeeunn` 
 > 번역
 1. cockroach-commands.md
 2. alter-database.md
