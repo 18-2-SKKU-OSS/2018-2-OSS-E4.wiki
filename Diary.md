@@ -2,14 +2,16 @@
 
 ***
 ## 2018-11-28 (Wed)
-
-#### `Taeeunn` 
+ 
 > 번역
+#### `Taeeunn`
+
 1. cockroach-commands.md
 2. alter-database.md
 3. manual-deployment.md
+
 #### `serin16`
-> 번역
+
 1. demo-data-replication.md
 2. demo-fault-tolerance-and-recovery.md
 
