@@ -14,12 +14,12 @@
 2. demo-fault-tolerance-and-recovery.md
 
 > 제안사항 & 느낀점
-1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다.
+1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn (Kim Tae Eun)
 2. HueyPark의 번역 예시를 따르면 summary 표 부분은 번역하지 않는다. <---by melrose98 (Yang Ju Won)
-3. wiki에 diary page를 생성하고 매일 각자가 한 활동을 기록하기로 했다.
-4. issue에서 번역파일을 정한 후 [번역]을 올리고 번역 완료된 후 closed하기로 했다. 
+3. wiki에 diary page를 생성하고 매일 각자가 한 활동을 기록하기로 했다. <---by Taeeunn (Kim Tae Eun)
+4. issue에서 번역파일을 정한 후 [번역]을 올리고 번역 완료된 후 closed하기로 했다. <---by Taeeunn (Kim Tae Eun)
 5. HueyPark의 번역 예시를 따르면 '--합니다' 체를 사용한다. <---by melrose98 (Yang Ju Won)
 
-   또한 명령어 문장의 경우 '--십시오' 체를 사용한다.
+   또한 명령어 문장의 경우 '--십시오' 체를 사용한다. <---by Taeeunn (Kim Tae Eun)
 6. 같은 카테고리(e.g. Explore Feature)에 있는 문서의 경우 중복되는 부분이 있으므로 통일성있게 번역하면 좋을 것 같다. <--by serin16
 
