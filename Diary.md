@@ -15,6 +15,7 @@
 1. demo-data-replication.md
 2. demo-fault-tolerance-and-recovery.md
 
+
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
 2. HueyPark의 번역 예시를 따르면 summary 표 부분은 번역하지 않는다. <---by melrose98
