@@ -16,4 +16,4 @@
 
 ## About Project
 - Clone files from <CockroachDB/docs>(https://github.com/cockroachdb/docs)
-- Pull-request to <CockroachDB/docs>-"translate_ko"(https://github.com/hueypark/docs/tree/translate-ko)
+- Pull-request to <CockroachDB/docs>-"translate-ko"(https://github.com/hueypark/docs/tree/translate-ko)
