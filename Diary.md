@@ -22,5 +22,5 @@
 
    또한 명령어 문장의 경우 '--십시오' 체를 사용한다. <---by Taeeunn
 6. 같은 카테고리(e.g. Explore Feature)에 있는 문서의 경우 중복되는 부분이 있으므로 통일성있게 번역하면 좋을 것 같다. <---by serin16
-7. 한국어 번역이 완료된 파일은 마지막 commit message 를 "파일이름+/*Translated into Korean*/"으로 하기로 했다. <---by Taeeunn
+7. 한국어 번역이 완료된 파일은 마지막 commit message 를 "파일이름+/**Translated into Korean**/"으로 하기로 했다. <---by Taeeunn
 
