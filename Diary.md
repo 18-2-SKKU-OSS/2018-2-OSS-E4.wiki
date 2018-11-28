@@ -15,6 +15,9 @@
 1. demo-data-replication.md
 2. demo-fault-tolerance-and-recovery.md
 
+#### `melrose98`
+
+1. build-an-app-with-cockroachdb.md 
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
