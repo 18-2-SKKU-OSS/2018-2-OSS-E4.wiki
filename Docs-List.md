@@ -61,7 +61,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Cross-Cloud Migration
 - [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md)
 #### Follow-the-Workload
-- [demo-follow-the-workload.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-follow-the-workload.md)
+- [~~demo-follow-the-workload.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-follow-the-workload.md)`2018-11-29, Taeeunn`
 #### Orchestration
 - [orchestrate-a-local-cluster-with-kubernetes-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-a-local-cluster-with-kubernetes-insecure.md)
 #### JSON Support
