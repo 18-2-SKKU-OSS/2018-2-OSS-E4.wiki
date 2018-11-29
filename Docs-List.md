@@ -55,7 +55,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Fault Tolerance & Recovery
 - [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)
 #### Automatic Rebalancing
-- [demo-automatic-rebalancing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md)
+- [~~demo-automatic-rebalancing.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md)`2018-11-29, Taeeunn`
 #### Serializable Transactions
 - [demo-serializable.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-serializable.md)
 #### Cross-Cloud Migration
