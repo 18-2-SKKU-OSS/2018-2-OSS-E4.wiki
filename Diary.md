@@ -6,7 +6,7 @@
 > 번역
 #### `Taeeunn`
 
-1. cockroach-commands.md
+1. [cockroach-commands.md](cockroach-commands.md)
 2. alter-database.md
 3. manual-deployment.md
 
