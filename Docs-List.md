@@ -328,7 +328,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### RELEASE SAVEPOINT
 - release-savepoint.md 
 ##### RESET <session variable>
-- reset-vars.md
+- ~~reset-vars.md~~ `2018-11-28, tjddud3345`
 ##### RESET CLUSTER SETTING
 - reset-cluster-setting.md
 ##### RESTORE (Enterprise)
