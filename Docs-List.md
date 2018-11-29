@@ -5,7 +5,7 @@
 ### Get Started
 
 #### Install CockroachDB 
-- install-cockroachdb.html
+- [install-cockroachdb.html](install-cockroachdb.html)
 #### Start a Local Cluster
 ##### From Binary 
 - ~~start-a-local-cluster.md~~
