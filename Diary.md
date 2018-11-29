@@ -44,6 +44,11 @@
 #### `Taeeunn`
 hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다. https://github.com/cockroachdb/docs/issues/4053
 ![comment](https://user-images.githubusercontent.com/32799078/49191891-e5860680-f3bb-11e8-99b6-ca96f3827143.png)
+#### `serin16`
+클라우드 네이티브(cloud-native)에 대해 공부했다.
+참고자료
+* [최신 개발기술 트렌드-클라우드 네이티브](https://m.post.naver.com/viewer/postView.nhn?volumeNo=10118008&memberNo=36733075)
+* [클라우드 네이티브 애플리케이션의 이해](https://www.redhat.com/ko/topics/cloud-native-apps)
 > 번역
 #### `serin16`
 1. [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md) 번역중
