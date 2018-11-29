@@ -48,4 +48,4 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 #### `serin16`
 1. [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md) 번역중
 > 제안사항 & 느낀점
-1. 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같다. Cockroachdb는 cloud-native SQL database 이다. 그래서 오늘은 cloud-native 의 개념에 대해 알아보았는데 한글 자료도 번역체가 심하고 영어 용어 그대로 쓰여져서 이해가 힘들었다. Cockroachdb(https://github.com/cockroachdb/cockroach)의 README.md 등 프로젝트에 대한 부연 설명을 2018-2-OSS-E4(https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4) 의 README.md에 추가하면 좋을 것 같아 더 공부 중이다. ---> by serin16 
+1. 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같다. Cockroachdb는 cloud-native SQL database 이다. 그래서 오늘은 cloud-native 의 개념에 대해 알아보았는데 한글 자료도 번역체가 심하고 영어 용어 그대로 쓰여져서 이해가 힘들었다. [Cockroachdb](https://github.com/cockroachdb/cockroach) 의 README.md 등 프로젝트에 대한 부연 설명을 [2018-2-OSS-E4](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4) 의 README.md에 추가하면 좋을 것 같아 더 공부 중이다. ---> by serin16 
