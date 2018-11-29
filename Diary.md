@@ -6,18 +6,18 @@
 > 번역
 #### `Taeeunn`
 
-1. [cockroach-commands.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/cockroach-commands.md)
-2. [alter-database.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/alter-database.md)
-3. [manual-deployment.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manual-deployment.md)
+1. [cockroach-commands.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/cockroach-commands.md) 번역완료
+2. [alter-database.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/alter-database.md) 번역완료
+3. [manual-deployment.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manual-deployment.md) 번역완료
 
 #### `serin16`
 
-1. [demo-data-replication.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-data-replication.md)
-2. [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)
+1. [demo-data-replication.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-data-replication.md)번역완료
+2. [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)번역중
 
 #### `melrose98`
 
-1. [build-an-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md)
+1. [build-an-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md)번역완료
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
