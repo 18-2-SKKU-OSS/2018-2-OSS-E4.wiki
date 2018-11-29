@@ -21,7 +21,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Build an App
 ##### Overview
-- [build-an-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md)
+- [~~build-an-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md)`2018-11-28, melrose98` 
 ##### Go
 - [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md)
 - [build-a-go-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md)
