@@ -77,7 +77,7 @@
 
 #### Manual Deployment
 ##### Overview
-- manual-deployment.md
+-~~manual-deployment.md~~ `2018-11-28, Taeeunn`
 ##### On-Premises
 - deploy-cockroachdb-on-premises-insecure.md
 - deploy-cockroachdb-on-premises.md
@@ -224,7 +224,7 @@
 ##### ALTER COLUMN
 - alter-column.md 
 ##### ALTER DATABASE
-- alter-database.md 
+- ~~alter-database.md~~ `2018-11-28, Taeeunn`
 ##### ALTER INDEX
 - alter-index.md 
 ##### ALTER RANGE
@@ -524,7 +524,7 @@
 
 ### CLI
 #### Overview
-- cockroach-commands.md 
+- ~~cockroach-commands.md~~ `2018-11-28, Taeeunn`
 #### cockroach start
 - start-a-node.md 
 #### cockroach init
