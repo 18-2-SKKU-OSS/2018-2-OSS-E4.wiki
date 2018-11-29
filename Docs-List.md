@@ -133,19 +133,70 @@
 - performance-tuning.md
 
 #### Enterprise Features
-#####
-#####
-#####
-#####
-#####
-#####
-
-
+##### Request an Enterprise License
+- enterprise-licensing.md
+##### Table Partitioning
+- partitioning.md
+##### Node Map
+- enable-node-map.md
+##### Role-Based Access Control
+- roles.md
+##### Encryption at Rest
+- encryption.md
+##### Change Data Capture (Enterprise)
+- change-data-capture.md
 
 ### Migrate
+#### Migration Overview
+- migration-overview.md
+#### Migrate from Postgres
+- migrate-from-postgres.md
+#### Migrate from MySQL
+- migrate-from-mysql.md
+#### Migrate from CSV
+- migrate-from-csv.md
+
 ### Maintain
+#### Upgrade to CockroachDB v2.1
+- upgrade-cockroach-version.md
+#### Manage Long-Running Queries
+- manage-long-running-queries.md 
+#### Decommission Nodes
+- remove-nodes.md
+#### Import Data
+- import-data.md
+#### Back up and Restore Data
+- backup-and-restore.md
+#### Create a File Server for IMPORT/BACKUP
+- create-a-file-server.md
+#### Rotate Security Certificates
+- rotate-certificates.md 
+#### Diagnostics Reporting
+- diagnostics-reporting.md
+#### SQL Audit Logging (Experimental)
+- sql-audit-logging.md
+
 ### Troubleshoot
+#### Overview
+- troubleshooting-overview.md 
+#### Common Errors
+- common-errors.md
+#### Troubleshoot Cluster Setup
+- cluster-setup-troubleshooting.md 
+#### Troubleshoot Query Behavior
+- query-behavior-troubleshooting.md
+#### Understand Debug Logs
+- debug-and-error-logs.md 
+#### Support Resources
+- support-resources.md 
+#### File an Issue
+- file-an-issue.md
+
 ### Contribute
+#### Contribute to CockroachDB
+- contribute-to-cockroachdb.md
+#### Improve the Docs
+- improve-the-docs.md
 
 ## REFERENCES
 ## CONCEPTS
