@@ -651,9 +651,13 @@
 
 ## Get Started
 ### Sign Up for the Service
+- managed-sign-up-for-a-cluster.md 
 ### Connect to Your Cluster
+- managed-connect-to-your-cluster.md 
 ### Learn CockroachDB SQL
+- 
 ### Use the Admin UI
+- managed-use-the-admin-ui.md
 
 ## Use Your Cluster
 ### Migrate Data
@@ -665,4 +669,6 @@
 
 ## Manage Your Account
 ### User Management
+- managed-user-management.md
 ### Cluster Management
+- managed-cluster-management.md
