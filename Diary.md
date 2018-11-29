@@ -19,6 +19,11 @@
 
 1. [build-an-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md) 번역완료
  
+#### `tjddud3345`
+
+1. [reset-vars.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/reset-vars.md) 번역완료
+2. [commit-transaction.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/commit-transaction.md) 번역완료
+
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
