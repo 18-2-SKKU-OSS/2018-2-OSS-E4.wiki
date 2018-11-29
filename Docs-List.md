@@ -6,7 +6,7 @@
 ### Get Started
 
 #### Install CockroachDB 
-- [install-cockroachdb.html](2018-2-OSS-E4/docs/v2.1/install-cockroachdb.html)
+- [install-cockroachdb.html](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/install-cockroachdb.html)
 #### Start a Local Cluster
 ##### From Binary 
 - [~~start-a-local-cluster.md~~](2018-2-OSS-E4/docs/v2.1/start-a-local-cluster.md)
