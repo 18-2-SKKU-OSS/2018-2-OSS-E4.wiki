@@ -51,9 +51,9 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ### Explore Features
 
 #### Data Replication
-- [demo-data-replication.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-data-replication.md)
+- [demo-data-replication.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-data-replication.md)`2018-11-28, serin16`
 #### Fault Tolerance & Recovery
-- [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)
+- [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)`2018-11-29, serin16`
 #### Automatic Rebalancing
 - [~~demo-automatic-rebalancing.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md)`2018-11-29, Taeeunn`
 #### Serializable Transactions
@@ -254,7 +254,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### CANCEL SESSION
 - cancel-session.md 
 ##### COMMIT
-- ~~commit-transaction.md~~ `2018-11-28, tjddud3345` 
+- [~~commit-transaction.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/commit-transaction.md) `2018-11-28, tjddud3345` 
 ##### CONFIGURE ZONE
 - configure-zone.md 
 ##### CREATE CHANGEFEED (Enterprise)
@@ -328,7 +328,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### RELEASE SAVEPOINT
 - release-savepoint.md 
 ##### RESET <session variable>
-- ~~reset-vars.md~~ `2018-11-28, tjddud3345`
+- [~~reset-vars.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/reset-vars.md) `2018-11-28, tjddud3345`
 ##### RESET CLUSTER SETTING
 - reset-cluster-setting.md
 ##### RESTORE (Enterprise)
