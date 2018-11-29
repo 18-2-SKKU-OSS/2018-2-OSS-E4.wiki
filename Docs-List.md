@@ -254,7 +254,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### CANCEL SESSION
 - cancel-session.md 
 ##### COMMIT
-- commit-transaction.md 
+- ~~commit-transaction.md~~ `2018-11-28, tjddud3345` 
 ##### CONFIGURE ZONE
 - configure-zone.md 
 ##### CREATE CHANGEFEED (Enterprise)
