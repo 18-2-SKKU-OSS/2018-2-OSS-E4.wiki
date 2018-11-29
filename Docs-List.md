@@ -1,4 +1,5 @@
-# From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
+From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
+------------------------------------------------------------------
 
 # COCKROACHDB
 
