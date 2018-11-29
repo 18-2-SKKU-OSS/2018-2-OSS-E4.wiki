@@ -53,7 +53,7 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 > 번역
 #### `serin16`
 1. [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md) 번역완료
-2. [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md) 번역중
+2. [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md) 번역완료
 
 #### `Taeeunn`
 1. [demo-automatic-rebalancing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md) 번역완료
