@@ -6,7 +6,7 @@
 > 번역
 #### `Taeeunn`
 
-1. [cockroach-commands.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/cockroach-commands.md#commands)
+1. [cockroach-commands.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/cockroach-commands.md)
 2. alter-database.md
 3. manual-deployment.md
 
