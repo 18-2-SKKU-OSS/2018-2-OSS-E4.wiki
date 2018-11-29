@@ -226,7 +226,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### ALTER COLUMN
 - alter-column.md 
 ##### ALTER DATABASE
-- ~~alter-database.md~~ `2018-11-28, Taeeunn`
+- [~~alter-database.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/alter-database.md) `2018-11-28, Taeeunn`
 ##### ALTER INDEX
 - alter-index.md 
 ##### ALTER RANGE
@@ -526,7 +526,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 ### CLI
 #### Overview
-- ~~cockroach-commands.md~~ `2018-11-28, Taeeunn`
+- [~~cockroach-commands.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/cockroach-commands.md) `2018-11-28, Taeeunn`
 #### cockroach start
 - start-a-node.md 
 #### cockroach init
