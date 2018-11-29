@@ -9,29 +9,29 @@
 - [install-cockroachdb.html](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/install-cockroachdb.html)
 #### Start a Local Cluster
 ##### From Binary 
-- [~~start-a-local-cluster.md~~](2018-2-OSS-E4/docs/v2.1/start-a-local-cluster.md)
-- [secure-a-cluster.md](2018-2-OSS-E4/docs/v2.1/secure-a-cluster.md)
+- [~~start-a-local-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster.md)
+- [secure-a-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/secure-a-cluster.md)
 ##### In Docker
-- [start-a-local-cluster-in-docker.md](2018-2-OSS-E4/docs/v2.1/start-a-local-cluster-in-docker.md)
+- [start-a-local-cluster-in-docker.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster-in-docker.md)
 
 #### Learn CockroachDB SQL
-- [learn-cockroachdb-sql.md](2018-2-OSS-E4/docs/v2.1/learn-cockroachdb-sql.md)
+- [learn-cockroachdb-sql.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/learn-cockroachdb-sql.md)
 
 #### Build an App
 ##### Overview
-- [build-an-app-with-cockroachdb.md](2018-2-OSS-E4/docs/v2.1/build-an-app-with-cockroachdb.md)
+- [build-an-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-an-app-with-cockroachdb.md)
 ##### Go
-- [build-a-go-app-with-cockroachdb-gorm.md](2018-2-OSS-E4/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md)
-- [build-a-go-app-with-cockroachdb.md](2018-2-OSS-E4/docs/v2.1/build-a-go-app-with-cockroachdb.md)
+- [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md)
+- [build-a-go-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md)
 ##### Python
-- [build-a-python-app-with-cockroachdb-sqlalchemy.md](2018-2-OSS-E4/docs/v2.1/build-a-python-app-with-cockroachdb-sqlalchemy.md)
-- [build-a-python-app-with-cockroachdb.md](2018-2-OSS-E4/docs/v2.1/build-a-python-app-with-cockroachdb.md)
+- [build-a-python-app-with-cockroachdb-sqlalchemy.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb-sqlalchemy.md)
+- [build-a-python-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb.md)
 ##### Ruby
-- [build-a-ruby-app-with-cockroachdb-activerecord.md](2018-2-OSS-E4/docs/v2.1/build-a-ruby-app-with-cockroachdb-activerecord.md)
-- [build-a-ruby-app-with-cockroachdb.md](2018-2-OSS-E4/docs/v2.1/build-a-ruby-app-with-cockroachdb.md)
+- [build-a-ruby-app-with-cockroachdb-activerecord.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb-activerecord.md)
+- [build-a-ruby-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb.md)
 ##### Java
-- [build-a-java-app-with-cockroachdb-hibernate.md](2018-2-OSS-E4/docs/v2.1/build-a-java-app-with-cockroachdb-hibernate.md)
-- [build-a-java-app-with-cockroachdb.md](2018-2-OSS-E4/docs/v2.1/build-a-java-app-with-cockroachdb.md)
+- [build-a-java-app-with-cockroachdb-hibernate.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb-hibernate.md)
+- [build-a-java-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb.md)
 ##### Node.js
 - build-a-nodejs-app-with-cockroachdb-sequelize.md
 - build-a-nodejs-app-with-cockroachdb.md
