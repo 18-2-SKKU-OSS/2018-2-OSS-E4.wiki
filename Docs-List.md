@@ -33,66 +33,66 @@
 - [build-a-java-app-with-cockroachdb-hibernate.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb-hibernate.md)
 - [build-a-java-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb.md)
 ##### Node.js
-- build-a-nodejs-app-with-cockroachdb-sequelize.md
-- build-a-nodejs-app-with-cockroachdb.md
+- [build-a-nodejs-app-with-cockroachdb-sequelize.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb-sequelize.md)
+- [build-a-nodejs-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb.md)
 ##### C++
-- build-a-c++-app-with-cockroachdb.md
+- [build-a-c++-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-c++-app-with-cockroachdb.md)
 ##### C# (.NET)
-- build-a-csharp-app-with-cockroachdb.md
+- [build-a-csharp-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-csharp-app-with-cockroachdb.md)
 ##### Clojure
-- build-a-clojure-app-with-cockroachdb.md
+- [build-a-clojure-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md)
 ##### PHP
-- build-a-php-app-with-cockroachdb.md
+- [build-a-php-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-php-app-with-cockroachdb.md)
 ##### Rust
-- build-a-rust-app-with-cockroachdb.md
+- [build-a-rust-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-rust-app-with-cockroachdb.md)
 
 ### Explore Features
 
 #### Data Replication
-- demo-data-replication.md
+- [demo-data-replication.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-data-replication.md)
 #### Fault Tolerance & Recovery
-- demo-fault-tolerance-and-recovery.md
+- [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md)
 #### Automatic Rebalancing
-- demo-automatic-rebalancing.md
+- [demo-automatic-rebalancing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md)
 #### Serializable Transactions
-- demo-serializable.md
+- [demo-serializable.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-serializable.md)
 #### Cross-Cloud Migration
-- demo-automatic-cloud-migration.md
+- [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md)
 #### Follow-the-Workload
-- demo-follow-the-workload.md
+- [demo-follow-the-workload.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-follow-the-workload.md)
 #### Orchestration
-- orchestrate-a-local-cluster-with-kubernetes-insecure.md
+- [orchestrate-a-local-cluster-with-kubernetes-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-a-local-cluster-with-kubernetes-insecure.md)
 #### JSON Support
-- demo-json-support.md
+- [demo-json-support.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-json-support.md)
 #### Third-Party Database Tools
-- third-party-database-tools.md
+- [third-party-database-tools.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/third-party-database-tools.md)
 
 ### Deploy
 
 #### Production Checklist
-- recommended-production-settings.md
+- [recommended-production-settings.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/recommended-production-settings.md)
 
 #### Test Deployment
-- deploy-a-test-cluster.md
+- [deploy-a-test-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-a-test-cluster.md)
 
 #### Manual Deployment
 ##### Overview
--~~manual-deployment.md~~ `2018-11-28, Taeeunn`
+- [~~manual-deployment.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manual-deployment.md) `2018-11-28, Taeeunn`
 ##### On-Premises
-- deploy-cockroachdb-on-premises-insecure.md
-- deploy-cockroachdb-on-premises.md
+- [deploy-cockroachdb-on-premises-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises-insecure.md)
+- [deploy-cockroachdb-on-premises.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises.md)
 ##### AWS
-- deploy-cockroachdb-on-aws-insecure.md
-- deploy-cockroachdb-on-aws.md
+- [deploy-cockroachdb-on-aws-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws-insecure.md)
+- [deploy-cockroachdb-on-aws.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws.md)
 ##### Azure
-- deploy-cockroachdb-on-microsoft-azure-insecure.md
-- deploy-cockroachdb-on-microsoft-azure.md
+- [deploy-cockroachdb-on-microsoft-azure-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-microsoft-azure-insecure.md)
+- [deploy-cockroachdb-on-microsoft-azure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-microsoft-azure.md)
 ##### Digital Ocean
-- deploy-cockroachdb-on-digital-ocean-insecure.md
-- deploy-cockroachdb-on-digital-ocean.md
+- [deploy-cockroachdb-on-digital-ocean-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean-insecure.md)
+- [deploy-cockroachdb-on-digital-ocean.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean.md)
 ##### Google Cloud Platform GCE
-- deploy-cockroachdb-on-google-cloud-platform-insecure.md
-- deploy-cockroachdb-on-google-cloud-platform.md
+- [deploy-cockroachdb-on-google-cloud-platform-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-google-cloud-platform-insecure.md)
+- [deploy-cockroachdb-on-google-cloud-platform.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-google-cloud-platform.md)
 
 #### Orchestrated Deployment
 ##### Overview
