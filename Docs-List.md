@@ -1,4 +1,4 @@
-# From CockroachDB Docs(https://www.cockroachlabs.com/docs/stable/)
+# From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 # COCKROACHDB
 <img width="449" alt="2018-11-29 9 01 30" src="https://user-images.githubusercontent.com/38908158/49190361-5ece2b00-f3b5-11e8-8d11-0bdb6fcca4fb.png"> <br>
