@@ -26,7 +26,7 @@
 
 > 기타
 #### `RyouJisu`
-1. CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함
+1. [CockroachDB Docs](https://www.cockroachlabs.com/docs/stable/)와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
