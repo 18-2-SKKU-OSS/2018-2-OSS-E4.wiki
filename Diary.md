@@ -24,6 +24,9 @@
 1. [reset-vars.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/reset-vars.md) 번역완료
 2. [commit-transaction.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/commit-transaction.md) 번역완료
 
+> 기타
+#### `RyouJisu`
+1. CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함
 
 > 제안사항 & 느낀점
 1. 다음부터는 홈페이지 메뉴얼 순서대로 매칭해보고 번역 파일을 결정해야겠다. <---by Taeeunn
@@ -35,21 +38,12 @@
    또한 명령어 문장의 경우 '--십시오' 체를 사용한다. <---by Taeeunn
 6. 같은 카테고리(e.g. Explore Feature)에 있는 문서의 경우 중복되는 부분이 있으므로 통일성있게 번역하면 좋을 것 같다. <---by serin16
 7. 한국어 번역이 완료된 파일은 마지막 commit message 를 "파일이름+/* Translated into Korean */"으로 하기로 했다. <---by Taeeunn
-
+8. 앞으로 프로젝트를 진행할 때는 모든 파일의 이름을 명확한 순서와 형식을 맞추어 설정해야겠다는 생각이 들었다. 팀프로젝트인 경우, 파일 이름의 형식들이 제멋대로인 경우가 많아 이번처럼 팀이 아닌 다른 사람이 파일들을 사용해야 될 때 정리하기 매우 힘든 것 같다. <---by RyouJisu
 
 
 ***
 ## 2018-11-29 (Thu)
 
-#### `Taeeunn`
-hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다. https://github.com/cockroachdb/docs/issues/4053
-![comment](https://user-images.githubusercontent.com/32799078/49191891-e5860680-f3bb-11e8-99b6-ca96f3827143.png)
-#### `serin16`
-클라우드 네이티브(cloud-native)에 대해 공부했다.
-
-참고자료
-* [최신 개발기술 트렌드-클라우드 네이티브](https://m.post.naver.com/viewer/postView.nhn?volumeNo=10118008&memberNo=36733075)
-* [클라우드 네이티브 애플리케이션의 이해](https://www.redhat.com/ko/topics/cloud-native-apps)
 > 번역
 #### `serin16`
 1. [demo-fault-tolerance-and-recovery.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-fault-tolerance-and-recovery.md) 번역완료
@@ -59,6 +53,20 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 1. [demo-automatic-rebalancing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-rebalancing.md) 번역완료
 2. [demo-serializable.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-serializable.md) 번역완료
 3. [demo-follow-the-workload.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-follow-the-workload.md) 번역완료
+
+> 기타
+#### `Taeeunn`
+hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다. https://github.com/cockroachdb/docs/issues/4053
+![comment](https://user-images.githubusercontent.com/32799078/49191891-e5860680-f3bb-11e8-99b6-ca96f3827143.png)
+#### `serin16`
+클라우드 네이티브(cloud-native)에 대해 공부했다.
+
+참고자료
+* [최신 개발기술 트렌드-클라우드 네이티브](https://m.post.naver.com/viewer/postView.nhn?volumeNo=10118008&memberNo=36733075)
+* [클라우드 네이티브 애플리케이션의 이해](https://www.redhat.com/ko/topics/cloud-native-apps)
+
+#### `RyouJisu`
+1. 전날 작업을 계속하면서 Wiki에 정리한 문서들에 링크 연결을 시도함
 
 > 제안사항 & 느낀점
 1. 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같다. Cockroachdb는 cloud-native SQL database 이다. 그래서 오늘은 cloud-native 의 개념에 대해 알아보았는데 한글 자료도 번역체가 심하고 영어 용어 그대로 쓰여져서 이해가 힘들었다. [Cockroachdb](https://github.com/cockroachdb/cockroach) 의 README.md 등 프로젝트에 대한 부연 설명을 [2018-2-OSS-E4](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4) 의 README.md에 추가하면 좋을 것 같아 더 공부 중이다. <--- by serin16 
