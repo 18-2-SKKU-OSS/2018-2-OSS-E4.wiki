@@ -98,27 +98,27 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Orchestrated Deployment
 ##### Overview
-- orchestration.md
+- [orchestration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestration.md)
 ##### Kubernetes Single-Cluster Deployment
-- orchestrate-cockroachdb-with-kubernetes-insecure.md
-- orchestrate-cockroachdb-with-kubernetes.md
+- [orchestrate-cockroachdb-with-kubernetes-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md)
+- [orchestrate-cockroachdb-with-kubernetes.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)
 ##### Kubernetes Multi-Cluster Deployment
-- orchestrate-cockroachdb-with-kubernetes-multi-cluster.md
+- [orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md)
 ##### Kubernetes Performance Deployment
-- kubernetes-performance.md
+- [kubernetes-performance.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/kubernetes-performance.md)
 ##### Docker Swarm Deployment
-- orchestrate-cockroachdb-with-docker-swarm-insecure.md
-- orchestrate-cockroachdb-with-docker-swarm.md
+- [orchestrate-cockroachdb-with-docker-swarm-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm-insecure.md)
+- [orchestrate-cockroachdb-with-docker-swarm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md)
 ##### Mesosphere DC/OS Deployment
-- orchestrate-cockroachdb-with-mesosphere-insecure.md
+- [orchestrate-cockroachdb-with-mesosphere-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-mesosphere-insecure.md)
 
 #### Monitoring and Alerting
 ##### Overview
-- monitoring-and-alerting.md
+- [monitoring-and-alerting.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitoring-and-alerting.md)
 ##### Use the Admin UI
-- admin-ui-access-and-navigate.md
+- [admin-ui-access-and-navigate.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md)
 ##### Use the Prometheus and Alertmanager
-- monitor-cockroachdb-with-prometheus.md
+- [monitor-cockroachdb-with-prometheus.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md)
 
 #### Access Management
 ##### Manage Users
