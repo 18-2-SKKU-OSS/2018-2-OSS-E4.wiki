@@ -72,3 +72,9 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 1. 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같다. Cockroachdb는 cloud-native SQL database 이다. 그래서 오늘은 cloud-native 의 개념에 대해 알아보았는데 한글 자료도 번역체가 심하고 영어 용어 그대로 쓰여져서 이해가 힘들었다. [Cockroachdb](https://github.com/cockroachdb/cockroach) 의 README.md 등 프로젝트에 대한 부연 설명을 [2018-2-OSS-E4](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4) 의 README.md에 추가하면 좋을 것 같아 더 공부 중이다. <--- by serin16 
 2. 파일마다 맨 처음 commit 할 때 최대한 다 번역한 후 오타 수정 등을 하기로 했다. (갑작스러운 외출 등의 이유는 괜찮음) <--- by Taeeunn
 3. 혹시나 번역기를 사용하는 사람은, 번역기에 오류가 있을 수 있으므로 주의해야 한다. <--- by Taeeunn
+
+***
+## 2018-11-30 (Fri)
+> 번역
+#### `Taeeunn`
+1. [demo-json-support.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-json-support.md) 번역완료
