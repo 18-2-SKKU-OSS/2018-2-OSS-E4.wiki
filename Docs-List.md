@@ -67,7 +67,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### JSON Support
 - [~~demo-json-support.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-json-support.md)`2018-11-30, Taeeunn`
 #### Third-Party Database Tools
-- [third-party-database-tools.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/third-party-database-tools.md)
+- [~~third-party-database-tools.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/third-party-database-tools.md)`2018-11-30, Taeeunn`
 
 ### Deploy
 
