@@ -79,3 +79,9 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 #### `Taeeunn`
 1. [demo-json-support.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-json-support.md) 번역완료
 2. [third-party-database-tools.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/third-party-database-tools.md) 번역완료
+
+***
+## 2018-12-01 (Sat)
+> 번역
+#### `Taeeunn`
+1. [learn-cockroachdb-sql.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/learn-cockroachdb-sql.md) 번역완료
