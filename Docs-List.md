@@ -12,7 +12,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Start a Local Cluster
 ##### From Binary 
 - [~~start-a-local-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster.md)
-- [~~secure-a-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/secure-a-cluster.md)`2018-12-02, RyouJisu`
+- [~~secure-a-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/secure-a-cluster.md)`2018-12-01, RyouJisu`
 ##### In Docker
 - [start-a-local-cluster-in-docker.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster-in-docker.md)
 
