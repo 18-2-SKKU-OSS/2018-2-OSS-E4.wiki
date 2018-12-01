@@ -82,7 +82,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~manual-deployment.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manual-deployment.md) `2018-11-28, Taeeunn`
 ##### On-Premises
 - [~~deploy-cockroachdb-on-premises-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises-insecure.md)`2018-12-01, Taeeunn`
-- [deploy-cockroachdb-on-premises.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises.md)
+- [~~deploy-cockroachdb-on-premises.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises.md)`2018-12-01, Taeeunn`
 ##### AWS
 - [deploy-cockroachdb-on-aws-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws-insecure.md)
 - [deploy-cockroachdb-on-aws.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws.md)
