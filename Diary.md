@@ -86,4 +86,6 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 #### `Taeeunn`
 1. [learn-cockroachdb-sql.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/learn-cockroachdb-sql.md) 번역완료
 2. [deploy-cockroachdb-on-premises-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises-insecure.md) 번역완료
+3. [deploy-cockroachdb-on-premises.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-premises.md) 번역완료
+
 
