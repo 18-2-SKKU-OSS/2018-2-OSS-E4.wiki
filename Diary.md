@@ -94,9 +94,14 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 5. [deploy-cockroachdb-on-aws-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws-insecure.md) 번역완료
 6. [deploy-cockroachdb-on-aws.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-aws.md) 번역완료
 
+
+#### `melrose98`
+1. [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md) 번역완료
+
 > 제안사항 & 느낀점
 1. 명령어이거나 고유명사인 경우를 제외하고는 모든 영어문장이나 단어를 번역해야함. (hueypark의 예시에 따라)
    헷갈리는 사람은 https://github.com/hueypark/docs/blob/translate-ko/v2.1/start-a-local-cluster.md 참고 <--- by Taeeunn
+2. 영어로 작성된 원본 파일에 문제가 있는 경우(글의 순서가 이상하거나, 중복된 내용이 여러 번 반복되는 경우 등) 어떻게 처리할 것인지 논의가 필요할 것 같다. <--- by melrose98
 
 
 
