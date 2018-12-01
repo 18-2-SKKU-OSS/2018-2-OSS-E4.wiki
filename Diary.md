@@ -106,7 +106,7 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 1. 명령어이거나 고유명사인 경우를 제외하고는 모든 영어문장이나 단어를 번역해야함. (hueypark의 예시에 따라)
    헷갈리는 사람은 https://github.com/hueypark/docs/blob/translate-ko/v2.1/start-a-local-cluster.md 참고 <--- by Taeeunn
 2. 영어로 작성된 원본 파일에 문제가 있는 경우(글의 순서가 이상하거나, 중복된 내용이 여러 번 반복되는 경우, 문장 오류나 오타 등) 어떻게 처리할 것인지 구체적인 논의가 필요할 것 같다. <--- by melrose98
-3. 번역완료한 문서 내의 링크를 클릭했을 때 에러 페이지가 뜨는 문제가 발생함. <--- by RyouJisu
+3. 번역완료한 문서 내의 링크를 클릭했을 때 에러 페이지가 뜨는 문제가 발생함. 해결 논의 필요. <--- by RyouJisu
 
 
 
