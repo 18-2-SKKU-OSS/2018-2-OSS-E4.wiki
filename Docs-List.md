@@ -17,7 +17,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [start-a-local-cluster-in-docker.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster-in-docker.md)
 
 #### Learn CockroachDB SQL
-- [learn-cockroachdb-sql.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/learn-cockroachdb-sql.md)
+- [~~learn-cockroachdb-sql.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/learn-cockroachdb-sql.md)`2018-12-01, Taeeunn`
 
 #### Build an App
 ##### Overview
