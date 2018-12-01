@@ -97,7 +97,7 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 
 #### `melrose98`
 1. [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md) 번역완료
-2. [build-a-go-app-with-cockroachdb.md] (https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md) 번역완료
+2. [build-a-go-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md) 번역완료
 
 > 제안사항 & 느낀점
 1. 명령어이거나 고유명사인 경우를 제외하고는 모든 영어문장이나 단어를 번역해야함. (hueypark의 예시에 따라)
