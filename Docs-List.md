@@ -114,7 +114,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Monitoring and Alerting
 ##### Overview
-- [monitoring-and-alerting.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitoring-and-alerting.md)
+- [~~monitoring-and-alerting.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitoring-and-alerting.md) `2018-11-30, tjddud3345`
 ##### Use the Admin UI
 - [admin-ui-access-and-navigate.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md)
 ##### Use the Prometheus and Alertmanager
