@@ -38,7 +38,7 @@
    또한 명령어 문장의 경우 '--십시오' 체를 사용한다. <---by Taeeunn
 6. 같은 카테고리(e.g. Explore Feature)에 있는 문서의 경우 중복되는 부분이 있으므로 통일성있게 번역하면 좋을 것 같다. <---by serin16
 7. 한국어 번역이 완료된 파일은 마지막 commit message 를 "파일이름+/* Translated into Korean */"으로 하기로 했다. <---by Taeeunn
-8. 앞으로 프로젝트를 진행할 때는 모든 파일의 이름을 명확한 순서와 형식을 맞추어 설정해야겠다는 생각이 들었다. 팀프로젝트인 경우, 파일 이름의 형식들이 제멋대로인 경우가 많아 이번처럼 팀이 아닌 다른 사람이 파일들을 사용해야 될 때 정리하기 매우 힘든 것 같다. <---by RyouJisu
+8. 앞으로 프로젝트를 진행할 때는 모든 파일의 이름을 통일된 순서와 형식을 맞추어 설정해야겠다는 생각이 들었다. 팀프로젝트인 경우, 파일 이름이 완성한 팀원들에 따라 제멋대로인 경우가 많아 이번처럼 팀이 아닌 외부인이 파일들을 사용해야 될 때 정리하기 매우 힘든 것 같다. <---by RyouJisu
 
 
 ***
@@ -99,10 +99,14 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 1. [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md) 번역완료
 2. [build-a-go-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md) 번역완료
 
+#### `RyouJisu`
+1. [secure-a-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/secure-a-cluster.md) 번역완료
+
 > 제안사항 & 느낀점
 1. 명령어이거나 고유명사인 경우를 제외하고는 모든 영어문장이나 단어를 번역해야함. (hueypark의 예시에 따라)
    헷갈리는 사람은 https://github.com/hueypark/docs/blob/translate-ko/v2.1/start-a-local-cluster.md 참고 <--- by Taeeunn
 2. 영어로 작성된 원본 파일에 문제가 있는 경우(글의 순서가 이상하거나, 중복된 내용이 여러 번 반복되는 경우, 문장 오류나 오타 등) 어떻게 처리할 것인지 구체적인 논의가 필요할 것 같다. <--- by melrose98
+3. 번역완료한 문서 내의 링크를 클릭했을 때 에러 페이지가 뜨는 문제가 발생함. <--- by RyouJisu
 
 
 
