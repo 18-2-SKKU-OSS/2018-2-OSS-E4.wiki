@@ -116,3 +116,6 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 2. [deploy-cockroachdb-on-digital-ocean.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean.md) 번역완료
 3. [recommended-production-settings.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/recommended-production-settings.md) 번역중
 
+#### `tjddud3345`
+1. [deploy-cockroachdb-on-microsoft-azure-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-microsoft-azure-insecure.md) 번역완료
+
