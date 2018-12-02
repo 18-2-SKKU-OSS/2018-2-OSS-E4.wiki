@@ -109,5 +109,7 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 3. 번역완료한 문서 내의 링크를 클릭했을 때 에러 페이지가 뜨는 문제가 발생함. 해결 논의 필요. -> CockroachDB 프로젝트 내의 docs 폴더만 클론해와서 발생하는 문제. 수정 불필요. <--- by RyouJisu
 
 
-
-
+## 2018-12-02 (Sun)
+> 번역
+#### `Taeeunn`
+1. [deploy-cockroachdb-on-digital-ocean-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean-insecure.md) 번역완료
