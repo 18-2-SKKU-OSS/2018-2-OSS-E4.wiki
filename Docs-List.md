@@ -90,7 +90,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [deploy-cockroachdb-on-microsoft-azure-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-microsoft-azure-insecure.md)
 - [deploy-cockroachdb-on-microsoft-azure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-microsoft-azure.md)
 ##### Digital Ocean
-- [deploy-cockroachdb-on-digital-ocean-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean-insecure.md)
+- [~~deploy-cockroachdb-on-digital-ocean-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean-insecure.md)`2018-12-02, Taeeunn`
 - [deploy-cockroachdb-on-digital-ocean.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-digital-ocean.md)
 ##### Google Cloud Platform GCE
 - [deploy-cockroachdb-on-google-cloud-platform-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-google-cloud-platform-insecure.md)
