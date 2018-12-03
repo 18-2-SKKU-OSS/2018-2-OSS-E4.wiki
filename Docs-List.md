@@ -98,7 +98,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Orchestrated Deployment
 ##### Overview
-- [orchestration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestration.md)
+- [~~orchestration.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestration.md)`2018-12-03, Taeeunn`
 ##### Kubernetes Single-Cluster Deployment
 - [orchestrate-cockroachdb-with-kubernetes-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md)
 - [orchestrate-cockroachdb-with-kubernetes.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)
