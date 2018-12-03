@@ -127,3 +127,8 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 1. 앞서 얘기한 영어로 작성된 원본 파일에 문제가 있는 경우(내용 중복)는 선택지(맥/리눅스/윈도우, secure/insecure 등..)에 따라 해당하는 내용을 표시하기 위해 있는 것이다. 따라서 원본 파일에 문제가 없다. <--- by RyouJisu
 2. 1번에 따라 이미 번역한 파일 중 중복되는 내용을 지운 것은 다시 복구하고, 번역하겠음. <--- by melrose98
 
+***
+## 2018-12-03 (Mon)
+> 번역
+#### `RyouJisu`
+1. [start-a-local-cluster-in-docker.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/start-a-local-cluster-in-docker.md) 번역완료
