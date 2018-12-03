@@ -139,7 +139,7 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 3. [deploy-cockroachdb-on-google-cloud-platform.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-cockroachdb-on-google-cloud-platform.md) 번역완료
 
 #### `melrose98`
-1. [build-a-java-app-with-cockroachdb.md](hhttps://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb.md) 번역완료
+1. [build-a-java-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb.md) 번역완료
 
 > 기타
 #### `Taeeunn`
