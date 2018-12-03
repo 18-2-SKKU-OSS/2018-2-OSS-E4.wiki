@@ -135,6 +135,5 @@ hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에
 
 > 기타
 #### `Taeeunn`
-1. https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
-
+1. https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
 Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목록을 정리했음. 팀원 모두들 Project 탭을 한번씩 보고 앞으로 이슈를 작성할 때마다 in Progress 란에 넣고, 만약 완료한 경우에 Done 칸에다가 추가하기 <--- by Taeeunn
