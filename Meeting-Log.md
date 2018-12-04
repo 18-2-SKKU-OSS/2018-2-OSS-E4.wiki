@@ -96,7 +96,7 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
 각자가 꾸준히 영문 매뉴얼을 한국어 번역함. 
 
-각자의 번역 상황은 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary와 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List 에 잘 기록되어 있다. 
+각자의 번역 상황은 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary 와 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List 에 잘 기록되어 있다. 
 
 모든 학생이 관련 프로젝트(CockroachDB)를 watch, star 함. 
 
