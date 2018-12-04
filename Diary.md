@@ -165,3 +165,6 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 ![star](https://user-images.githubusercontent.com/32799078/49428221-d0a8d900-f7e8-11e8-8a90-d6280bf3e324.png)
 
 맨처음 CockroachDB 프로젝트에 issue로 한국어 번역을 제안했던 hueypark(Jaewan Park)씨가 우리 팀의 github page에 star★ 등록함!!!
+
+> 제안사항 & 느낀점
+1. 번역할 파일 선택할 때 다른 팀원이 번역 중인 파일들과 형식이 비슷해서 겹치는 내용이 많을 것으로 생각되는 파일들은 지양하자. 주원아 미안 <--- by RyouJisu
