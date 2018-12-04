@@ -122,18 +122,19 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Access Management
 ##### Manage Users
-- create-and-manage-users.md *
+- [create-and-manage-users.md *](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-and-manage-users.md)
+- "*" 표시는 중복된 파일이 존재한다는 것을 의미함
 ##### Privileges
-- privileges.md
+- [privileges.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/privileges.md)
 
 #### Configure Replication Zones
-- configure-replication-zones.md
+- [configure-replication-zones.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md)
 
 #### Performance Benchmarking
-- performance-benchmarking-with-tpc-c.md
+- [performance-benchmarking-with-tpc-c.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md)
 
 #### Performance Tuning
-- performance-tuning.md
+- [performance-tuning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-tuning.md)
 
 #### Enterprise Features
 ##### Request an Enterprise License
