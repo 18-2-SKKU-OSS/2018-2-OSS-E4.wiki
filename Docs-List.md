@@ -116,7 +116,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Overview
 - [~~monitoring-and-alerting.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitoring-and-alerting.md) `2018-11-30, tjddud3345`
 ##### Use the Admin UI
-- [admin-ui-access-and-navigate.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md)
+- [~~admin-ui-access-and-navigate.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md) `2018-12-04, Taeeunn`
 ##### Use the Prometheus and Alertmanager
 - [monitor-cockroachdb-with-prometheus.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md)
 
