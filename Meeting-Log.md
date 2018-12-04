@@ -112,19 +112,21 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
 - hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다.
 	
-> https://github.com/cockroachdb/docs/issues/4053 
+>> https://github.com/cockroachdb/docs/issues/4053 
 
 - wiki에 diary page를 생성 (매일 한 활동 기록용)
 
-> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary
+>> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary
 
-- project를 생성하여 issue관리 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
+- project를 생성하여 issue관리 
+
+>> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
 
 3. 유지수, RyouJisu:
 
 - CockroachDB Docs와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함 
 
-> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List
+>> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List
 
 4. 신세린, serin16:
 
