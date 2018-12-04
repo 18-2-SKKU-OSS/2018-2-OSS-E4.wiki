@@ -135,7 +135,7 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
  
   * Documentation 원본 파일에 오류가 있는 경우를 검토함. 
 
-- #### `tjddud3345, 최성영`:
+- #### `tjddud3345` 최성영:
 
   * 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함.
 
