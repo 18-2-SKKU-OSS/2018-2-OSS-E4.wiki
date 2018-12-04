@@ -151,3 +151,6 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 > 번역
 #### `Taeeunn`
 1. [orchestrate-cockroachdb-with-kubernetes-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md) 번역완료
+
+#### `RyouJisu`
+1. [build-a-python-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb.md) 번역완료
