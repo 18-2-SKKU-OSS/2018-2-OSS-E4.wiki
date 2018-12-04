@@ -100,13 +100,13 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
 모든 학생이 관련 프로젝트(CockroachDB)를 watch, star 함. 
 
-1. `양주원, melrose98` : 
+1. #### `양주원, melrose98` : 
  
 - 원본 프로젝트에 Pull request하는 법에 대해 알아봄.
 
 - 원본 영어파일에 오류가 있는 경우에 한하여, 원본 프로젝트에 issue할 내용을 정리함. 
 
-2. `김태은, Taeeunn`:
+2. #### `김태은, Taeeunn`:
 
 - Readme를 작성함.  https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/README.md
 
@@ -122,19 +122,19 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
 >> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
 
-3. `유지수, RyouJisu`:
+3. #### `유지수, RyouJisu`:
 
 - CockroachDB Docs와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함 
 
 >> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List
 
-4. `신세린, serin16`:
+4. #### `신세린, serin16`:
 
 - 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같아 클라우드 네이티브(cloud-native)에 대해 공부했다.
  
 - Documentation 원본 파일에 오류가 있는 경우를 검토함. 
 
-5. `최성영, tjddud3345`:
+5. #### `최성영, tjddud3345`:
 
 - 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함.
 
