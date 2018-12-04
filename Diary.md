@@ -178,6 +178,8 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `Taeeunn`
 1. 아이캠퍼스에 올릴 보고서와 Wiki에 오늘(OSS-E4-12/04) 실습 내용 Meeting Log를 작성함.
 
+#### `RyouJisu`
+1. README.md 수정
 
 > 제안사항 & 느낀점
 1. 번역할 파일 선택할 때 다른 팀원이 번역 중인 파일들과 형식이 비슷해서 겹치는 내용이 많을 것으로 생각되는 파일들은 지양하자. 주원아 미안 <--- by RyouJisu
