@@ -68,7 +68,7 @@
 ![113](https://user-images.githubusercontent.com/32799078/49441316-7cfab780-f809-11e8-9332-b787cfa7d0e2.png)
 
 
-### *지난주부터 금일까지 팀활동 내용 정리 및 팀 Wiki에 정리
+### * 지난주부터 금일까지 팀활동 내용 정리 및 팀 Wiki에 정리
 
 https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary
 
