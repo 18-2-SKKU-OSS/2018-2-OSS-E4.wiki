@@ -161,4 +161,5 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 > 기타
 ![star](https://user-images.githubusercontent.com/32799078/49428221-d0a8d900-f7e8-11e8-8a90-d6280bf3e324.png)
+
 맨처음 한국어 번역을 제안했던 hueypark씨가 우리 팀의 github page에 star등록함!!!
