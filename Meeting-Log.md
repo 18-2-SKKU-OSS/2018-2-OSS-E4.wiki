@@ -123,6 +123,8 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
       https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
 
+  * 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함
+
 - #### `RyouJisu` 유지수:
 
   * CockroachDB Docs와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함 
