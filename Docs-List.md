@@ -72,7 +72,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ### Deploy
 
 #### Production Checklist
-- [recommended-production-settings.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/recommended-production-settings.md)
+- [~~recommended-production-settings.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/recommended-production-settings.md)`2018-12-04, Taeeunn`
 
 #### Test Deployment
 - [~~deploy-a-test-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/deploy-a-test-cluster.md)`2018-12-01, Taeeunn`
