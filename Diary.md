@@ -162,7 +162,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 2. [build-a-python-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb.md) 번역완료
 
 #### `melrose98`
-1. [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md) 번역 수정완료
+1. [build-a-go-app-with-cockroachdb-gorm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb-gorm.md) 번역 수정 완료
 2. [build-a-go-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md) 번역 수정 완료
 
 > 기타
