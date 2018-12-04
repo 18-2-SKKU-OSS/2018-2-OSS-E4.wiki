@@ -27,7 +27,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~build-a-go-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-go-app-with-cockroachdb.md)`2018-12-01, melrose98` 
 ##### Python
 - [~~build-a-python-app-with-cockroachdb-sqlalchemy.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb-sqlalchemy.md)`2018-12-04, RyouJisu`
-- [build-a-python-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb.md)
+- [~~build-a-python-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-python-app-with-cockroachdb.md)`2018-12-04, RyouJisu`
 ##### Ruby
 - [build-a-ruby-app-with-cockroachdb-activerecord.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb-activerecord.md)
 - [build-a-ruby-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb.md)
