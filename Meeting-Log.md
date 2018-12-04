@@ -65,7 +65,7 @@
 
 (12/04) 맨처음 CockroachDB 프로젝트에 issue로 한국어 번역을 제안했던 hueypark(Jaewan Park)씨가 우리 팀의 github page에 star★ 등록함!! 
 
-![star](https://user-images.githubusercontent.com/32799078/49441006-9b13e800-f808-11e8-8de0-7a8788086170.png)
+![113](https://user-images.githubusercontent.com/32799078/49441316-7cfab780-f809-11e8-9332-b787cfa7d0e2.png)
 
 
 ### *지난주부터 금일까지 팀활동 내용 정리 및 팀 Wiki에 정리
