@@ -129,6 +129,8 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
       https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List
 
+  * Readme를 보완함.  
+
 - #### `serin16` 신세린:
 
   * 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같아 클라우드 네이티브(cloud-native)에 대해 공부했다.
