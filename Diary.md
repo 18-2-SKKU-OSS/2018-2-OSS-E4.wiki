@@ -176,7 +176,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 1. pull-request 방법을 알아보았음. fork 되어있는 repository에서 pull-request를 해야하므로 이 repository의 내용을 복사하여 옮겨야할 것 같다고 함.
 
 #### `Taeeunn`
-1. 아이캠퍼스에 올릴 보고서와 Wiki에 오늘(OSS-E4-12/04) 실습 내용을 작성함.
+1. 아이캠퍼스에 올릴 보고서와 Wiki에 오늘(OSS-E4-12/04) 실습 내용 Meeting Log를 작성함.
 
 
 > 제안사항 & 느낀점
