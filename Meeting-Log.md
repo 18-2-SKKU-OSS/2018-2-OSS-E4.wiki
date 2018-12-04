@@ -100,43 +100,43 @@ https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1
 
 모든 학생이 관련 프로젝트(CockroachDB)를 watch, star 함. 
 
-1. #### `양주원, melrose98` : 
+- #### `melrose98` 양주원 : 
  
-- 원본 프로젝트에 Pull request하는 법에 대해 알아봄.
+1. 원본 프로젝트에 Pull request하는 법에 대해 알아봄.
 
-- 원본 영어파일에 오류가 있는 경우에 한하여, 원본 프로젝트에 issue할 내용을 정리함. 
+2. 원본 영어파일에 오류가 있는 경우에 한하여, 원본 프로젝트에 issue할 내용을 정리함. 
 
-2. #### `김태은, Taeeunn`:
+- #### `Taeeunn` 김태은:
 
-- Readme를 작성함.  https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/README.md
+1. Readme를 작성함.  https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/README.md
 
-- hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다.
+2. hyeypark의 CockroachDB 한국어 번역 issue에 팀 소개와 현재 상황에 대한 comment를 달았다.
 	
->> https://github.com/cockroachdb/docs/issues/4053 
+> https://github.com/cockroachdb/docs/issues/4053 
 
-- wiki에 diary page를 생성 (매일 한 활동 기록용)
+3. wiki에 diary page를 생성 (매일 한 활동 기록용)
 
->> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary
+> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Diary
 
-- project를 생성하여 issue관리 
+4. project를 생성하여 issue관리 
 
->> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
+> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/projects/1  
 
-3. #### `유지수, RyouJisu`:
+- #### `RyouJisu` 유지수:
 
-- CockroachDB Docs와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함 
+1. CockroachDB Docs와 clone 했던 docs 파일들을 비교하면서 홈페이지 문서 순서대로 Wiki에 정리함 
 
 >> https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/wiki/Docs-List
 
-4. #### `신세린, serin16`:
+- #### `serin16` 신세린:
 
-- 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같아 클라우드 네이티브(cloud-native)에 대해 공부했다.
+1. 정확한 번역을 위해 Cockroachdb에 대해 더 자세히 알아보고 공부하면 좋을 것 같아 클라우드 네이티브(cloud-native)에 대해 공부했다.
  
-- Documentation 원본 파일에 오류가 있는 경우를 검토함. 
+2. Documentation 원본 파일에 오류가 있는 경우를 검토함. 
 
-5. #### `최성영, tjddud3345`:
+- #### `tjddud3345, 최성영`:
 
-- 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함.
+1. 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함.
 
 
 ### * 활동시 이슈내용 및 고려사항 그리고 제안사항을 작성함
