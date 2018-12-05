@@ -110,7 +110,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~orchestrate-cockroachdb-with-docker-swarm-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm-insecure.md) `2018-12-05, tjddud3345`
 - [orchestrate-cockroachdb-with-docker-swarm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md)
 ##### Mesosphere DC/OS Deployment
-- [orchestrate-cockroachdb-with-mesosphere-insecure.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-mesosphere-insecure.md)
+- [~~orchestrate-cockroachdb-with-mesosphere-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-mesosphere-insecure.md)`2018-12-05, RyouJisu`
 
 #### Monitoring and Alerting
 ##### Overview
