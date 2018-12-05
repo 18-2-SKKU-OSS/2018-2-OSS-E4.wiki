@@ -35,8 +35,8 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~build-a-java-app-with-cockroachdb-hibernate.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb-hibernate.md)`2018-12-02, melrose98` 
 - [~~build-a-java-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-java-app-with-cockroachdb.md)`2018-12-03, melrose98` 
 ##### Node.js
-- [build-a-nodejs-app-with-cockroachdb-sequelize.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb-sequelize.md)
-- [build-a-nodejs-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb.md)
+- [~~build-a-nodejs-app-with-cockroachdb-sequelize.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb-sequelize.md)`2018-12-05, melrose98` 
+- [~~build-a-nodejs-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb.md)`2018-12-05, melrose98` 
 ##### C++
 - [build-a-c++-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-c++-app-with-cockroachdb.md)
 ##### C# (.NET)
