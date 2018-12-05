@@ -116,7 +116,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Overview
 - [~~monitoring-and-alerting.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitoring-and-alerting.md) `2018-11-30, tjddud3345`
 ##### Use the Admin UI
-- [~~admin-ui-access-and-navigate.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md) `2018-12-04, Taeeunn`
+- [~~admin-ui-access-and-navigate.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md)`2018-12-04, Taeeunn`
 ##### Use the Prometheus and Alertmanager
 - [monitor-cockroachdb-with-prometheus.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md)
 
@@ -125,7 +125,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [create-and-manage-users.md *](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-and-manage-users.md)
 - "*" 표시는 중복된 파일이 존재한다는 것을 의미함
 ##### Privileges
-- [privileges.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/privileges.md)
+- [~~privileges.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/privileges.md)`2018-12-05, Taeeunn`
 
 #### Configure Replication Zones
 - [configure-replication-zones.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md)
