@@ -108,7 +108,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [kubernetes-performance.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/kubernetes-performance.md)
 ##### Docker Swarm Deployment
 - [~~orchestrate-cockroachdb-with-docker-swarm-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm-insecure.md) `2018-12-05, tjddud3345`
-- [orchestrate-cockroachdb-with-docker-swarm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md)
+- [~~orchestrate-cockroachdb-with-docker-swarm.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md) `2018-12-06, tjddud3345`
 ##### Mesosphere DC/OS Deployment
 - [~~orchestrate-cockroachdb-with-mesosphere-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-mesosphere-insecure.md)`2018-12-05, RyouJisu`
 
