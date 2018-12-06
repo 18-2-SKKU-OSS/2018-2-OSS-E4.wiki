@@ -101,7 +101,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~orchestration.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestration.md)`2018-12-03, Taeeunn`
 ##### Kubernetes Single-Cluster Deployment
 - [~~orchestrate-cockroachdb-with-kubernetes-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md)`2018-12-04, Taeeunn`
-- [orchestrate-cockroachdb-with-kubernetes.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)
+- [~~orchestrate-cockroachdb-with-kubernetes.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)`2018-12-06, Taeeunn`
 ##### Kubernetes Multi-Cluster Deployment
 - [orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md)
 ##### Kubernetes Performance Deployment
