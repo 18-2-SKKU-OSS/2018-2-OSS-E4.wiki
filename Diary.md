@@ -203,3 +203,9 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 ***
 ## 2018-12-06 (Thu)
+
+> 번역
+
+#### `melrose98`
+1. [build-a-ruby-app-with-cockroachdb-activerecord.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb-activerecord.md) 번역완료
+2. [build-a-ruby-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-ruby-app-with-cockroachdb.md) 번역완료
