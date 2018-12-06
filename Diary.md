@@ -217,6 +217,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `Taeeunn`
 1. [monitor-cockroachdb-with-prometheus.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md) 번역완료
 2. [orchestrate-cockroachdb-with-kubernetes.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md) 번역완료
+3. [enterprise-licensing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enterprise-licensing.md) 번역완료
 
 #### `tjddud3345`
 1. [orchestrate-cockroachdb-with-docker-swarm.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md) 번역완료
