@@ -118,7 +118,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Use the Admin UI
 - [~~admin-ui-access-and-navigate.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/admin-ui-access-and-navigate.md)`2018-12-04, Taeeunn`
 ##### Use the Prometheus and Alertmanager
-- [monitor-cockroachdb-with-prometheus.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md)
+- [~~monitor-cockroachdb-with-prometheus.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/monitor-cockroachdb-with-prometheus.md)`2018-12-06, Taeeunn`
 
 #### Access Management
 ##### Manage Users
