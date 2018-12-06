@@ -138,7 +138,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Enterprise Features
 ##### Request an Enterprise License
-- [enterprise-licensing.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enterprise-licensing.md)
+- [~~enterprise-licensing.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enterprise-licensing.md) `2018-12-06, tjddud3345`
 ##### Table Partitioning
 - partitioning.md
 ##### Node Map
