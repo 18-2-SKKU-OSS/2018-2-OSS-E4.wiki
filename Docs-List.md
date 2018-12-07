@@ -152,7 +152,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 ### Migrate
 #### Migration Overview
-- migration-overview.md
+- ~~migration-overview.md~~ `2018-12-07, tjddud3345`
 #### Migrate from Postgres
 - migrate-from-postgres.md
 #### Migrate from MySQL
