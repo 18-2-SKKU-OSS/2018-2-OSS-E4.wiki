@@ -122,7 +122,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 #### Access Management
 ##### Manage Users
-- [create-and-manage-users.md *](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-and-manage-users.md)
+- [~~create-and-manage-users.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-and-manage-users.md)*`2018-12-07, RyouJisu`
 - "*" 표시는 중복된 파일이 존재한다는 것을 의미함
 ##### Privileges
 - [~~privileges.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/privileges.md)`2018-12-05, Taeeunn`
