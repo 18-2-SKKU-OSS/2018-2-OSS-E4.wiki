@@ -131,7 +131,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~configure-replication-zones.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md)`2018-12-07, Taeeunn`
 
 #### Performance Benchmarking
-- [performance-benchmarking-with-tpc-c.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md)
+- [~~performance-benchmarking-with-tpc-c.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md)`2018-12-07, Taeeunn`
 
 #### Performance Tuning
 - [performance-tuning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-tuning.md)
