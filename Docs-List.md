@@ -128,7 +128,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~privileges.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/privileges.md)`2018-12-05, Taeeunn`
 
 #### Configure Replication Zones
-- [configure-replication-zones.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md)
+- [~~configure-replication-zones.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md)`2018-12-07, Taeeunn`
 
 #### Performance Benchmarking
 - [performance-benchmarking-with-tpc-c.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md)
