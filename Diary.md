@@ -231,6 +231,8 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `Taeeunn`
 1. [enable-node-map.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enable-node-map.md) 번역완료
 2. [configure-replication-zones.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/configure-replication-zones.md) 번역완료
+3. [performance-benchmarking-with-tpc-c.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md) 번역완료
+
 
 
 #### `RyouJisu`
