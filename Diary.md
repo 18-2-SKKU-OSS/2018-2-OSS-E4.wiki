@@ -251,10 +251,17 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `Taeeunn`  
 1. [roles.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/roles.md) 번역완료
 2. [encryption.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/encryption.md) 번역완료
-3. [partitioning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/partitioning.md) 번역완료
+3. [partitioning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/partitioning.md) 번역중
 
 
 #### `melrose98`
 1. [build-a-c++-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-c++-app-with-cockroachdb.md) 번역완료
 2. [build-a-clojure-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md) 번역완료
 3. [build-a-csharp-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-csharp-app-with-cockroachdb.md) 번역완료
+
+***
+## 2018-12-09 (Sun)
+> 번역
+
+#### `Taeeunn` 
+1. [partitioning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/partitioning.md) 번역완료
