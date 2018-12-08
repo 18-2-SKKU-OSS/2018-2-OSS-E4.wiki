@@ -38,11 +38,11 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~build-a-nodejs-app-with-cockroachdb-sequelize.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb-sequelize.md)`2018-12-05, melrose98` 
 - [~~build-a-nodejs-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-nodejs-app-with-cockroachdb.md)`2018-12-05, melrose98` 
 ##### C++
-- [build-a-c++-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-c++-app-with-cockroachdb.md)
+- [~~build-a-c++-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-c++-app-with-cockroachdb.md)`2018-12-08, melrose98` 
 ##### C# (.NET)
-- [build-a-csharp-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-csharp-app-with-cockroachdb.md)
+- [~~build-a-csharp-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-csharp-app-with-cockroachdb.md)`2018-12-08, melrose98`
 ##### Clojure
-- [build-a-clojure-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md)
+- [~~build-a-clojure-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md)`2018-12-08, melrose98`
 ##### PHP
 - [build-a-php-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-php-app-with-cockroachdb.md)
 ##### Rust
