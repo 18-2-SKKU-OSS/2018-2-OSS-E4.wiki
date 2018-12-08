@@ -59,7 +59,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Serializable Transactions
 - [~~demo-serializable.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-serializable.md)`2018-11-29, Taeeunn`
 #### Cross-Cloud Migration
-- [~~demo-automatic-cloud-migration.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md)`2018-11-29, serin16`
+- [~~demo-automatic-cloud-migration.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md)`2018-11-29, serin16` `2018-12-09, Taeeunn`
 #### Follow-the-Workload
 - [~~demo-follow-the-workload.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-follow-the-workload.md)`2018-11-29, Taeeunn`
 #### Orchestration
