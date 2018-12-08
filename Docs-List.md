@@ -140,7 +140,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Request an Enterprise License
 - [~~enterprise-licensing.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enterprise-licensing.md) `2018-12-06, Taeeunn, tjddud3345`
 ##### Table Partitioning
-- partitioning.md
+- [~~partitioning.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/partitioning.md) `2018-12-09, Taeeunn`
 ##### Node Map
 - [~~enable-node-map.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/enable-node-map.md) `2018-12-07, Taeeunn`
 ##### Role-Based Access Control
