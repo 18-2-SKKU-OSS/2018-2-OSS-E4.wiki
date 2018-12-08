@@ -241,3 +241,12 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 > 기타
 #### `Taeeunn`
 1. docs list를 점검하고 각 팀원들의 진행상황을 파악하며, 중간에 빠진 파일이 없는지 검토함. 또한 팀원들의 번역결과를 보고 틀린사항이 있으면 issue에 올려 수정하도록 함. 
+
+
+***
+## 2018-12-08 (Sat)
+
+> 번역
+
+#### `Taeeunn`  
+1. [roles.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/roles.md) 번역완료
