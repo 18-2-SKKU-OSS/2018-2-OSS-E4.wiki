@@ -277,3 +277,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 1. [partitioning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/partitioning.md) 번역완료
 2. [demo-automatic-cloud-migration.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/demo-automatic-cloud-migration.md) 수정완료
 
+####`serin16`
+1.[orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md) 번역완료
+2.[migrate-from-mysql.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-mysql.md) 번역완료
+3.[migrate-from-csv.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-csv.md) 번역완료
