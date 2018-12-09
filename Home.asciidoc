@@ -30,6 +30,11 @@
  
 #### `최성영, tjddud3345` tjddud3345@naver.com 
 
+   1. CockroachDB 배경지식 공부
+   2. 11/27 실습 내용 보고서 작성
+   3. 총 10개의 메뉴얼 번역
+
+
 ***
 
 ## About Project
