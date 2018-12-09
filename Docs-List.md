@@ -148,13 +148,13 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Encryption at Rest
 - [~~encryption.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/encryption.md) `2018-12-08, Taeeunn`
 ##### Change Data Capture (Enterprise)
-- change-data-capture.md
+- [change-data-capture.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/change-data-capture.md)
 
 ### Migrate
 #### Migration Overview
 - [~~migration-overview.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migration-overview.md) `2018-12-07, tjddud3345`
 #### Migrate from Postgres
-- migrate-from-postgres.md
+- [migrate-from-postgres.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-postgres.md)
 #### Migrate from MySQL
 - [~~migrate-from-mysql.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-mysql.md)`2018-12-09, serin16`
 #### Migrate from CSV
