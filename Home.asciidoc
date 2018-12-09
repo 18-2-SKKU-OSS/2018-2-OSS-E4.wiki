@@ -6,26 +6,26 @@
 #### [팀원]  
 #### `김태은, Taeeunn` xodms8713@gmail.com  
  
-  - Readme 작성 
-  - CockroachDB 배경지식 공부
-  - 원본 프로젝트 issue에 comment 달아 issue 올린 사람에게 star를 받음 (https://github.com/cockroachdb/docs/issues/4053)
-  - wiki에 diary page를 생성 (매일 한 활동 기록용)
-  - project를 생성하여 issue 관리
-  - 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함. (issue를 올려 수정하도록 함)
-  - meeting log page에 12/5 실습 내용 보고서 작성
-  - wordpress 정적 페이지 관리
-  - 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
+   1. Readme 작성 
+   2. CockroachDB 배경지식 공부
+   3. 원본 프로젝트 issue에 comment 달아 issue 올린 사람에게 star를 받음 (https://github.com/cockroachdb/docs/issues/4053)
+   4. wiki에 diary page를 생성 (매일 한 활동 기록용)
+   5. project를 생성하여 issue 관리
+   6. 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함. (issue를 올려 수정하도록 함)
+   7. meeting log page에 12/5 실습 내용 보고서 작성
+   8. wordpress 정적 페이지 관리
+   9. 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
   
 
 신세린/ serin16 / inde3395@gmail.com 
  
 유지수 / RyouJisu / alji7@naver.com  
 
-  - 깃허브 markdown 사용법 공부 후 readme 및 wiki home 수정
-  - 문서 목차 정리 후 wiki에 docs list page 생성하고 링크 연결
-  - wiki에 meeting log page 생성 후 보고서 작성
-  - CockroachDB 배경지식 공부 후 발표 준비/발표
-  - 총 7개의 매뉴얼 번역
+   1. 깃허브 markdown 사용법 공부 후 readme 및 wiki home 수정
+   2. 문서 목차 정리 후 wiki에 docs list page 생성하고 링크 연결
+   3. wiki에 meeting log page 생성 후 보고서 작성
+   4. CockroachDB 배경지식 공부 후 발표 준비/발표
+   5. 총 7개의 매뉴얼 번역
 
 최성영/ tjddud3345 / tjddud3345@naver.com  
 
