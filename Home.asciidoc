@@ -4,7 +4,8 @@
 양주원 / melrose98 / melrose98@naver.com  
 
 #### [팀원]  
-김태은/ Taeeunn / xodms8713@gmail.com  
+#### `김태은`
+Taeeunn / xodms8713@gmail.com  
  
   - Readme 작성 
   - CockroachDB 배경지식 공부
