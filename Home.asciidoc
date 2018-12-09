@@ -5,6 +5,15 @@
 
 #### [팀원]  
 김태은/ Taeeunn / xodms8713@gmail.com  
+> 한 일 
+  - Readme 작성 
+  - 원본 프로젝트 issue에 comment 달아 issue 올린 사람에게 star를 받음 (https://github.com/cockroachdb/docs/issues/4053)
+  - wiki에 diary page를 생성 (매일 한 활동 기록용)
+  - project를 생성하여 issue 관리
+  - 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함. (issue를 올려 수정하도록 함)
+  - wordpress 정적 페이지 관리
+  - 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
+  - CockroachDB 배경지식 공부
 
 신세린/ serin16 / inde3395@gmail.com 
  
