@@ -12,6 +12,7 @@
   - wiki에 diary page를 생성 (매일 한 활동 기록용)
   - project를 생성하여 issue 관리
   - 학생들의 번역 상황을 검토하여 틀린사항이 있는지 확인함. (issue를 올려 수정하도록 함)
+  - meeting log page에 12/5 실습 내용 보고서 작성
   - wordpress 정적 페이지 관리
   - 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
   
