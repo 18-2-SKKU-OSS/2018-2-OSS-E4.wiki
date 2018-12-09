@@ -259,6 +259,16 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 2. [build-a-clojure-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md) 번역완료
 3. [build-a-csharp-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-csharp-app-with-cockroachdb.md) 번역완료
 
+> 기타
+#### `serin16` && `RyouJisu`
+1. 15주차(12/11) 팀 발표내용 및 역할 선정(팀별 5분 발표, 발표자료는 팀 정적페이지와 팀/개인별 활동내역)
+- `RyouJisu`
+  - 팀원 소개(역할과 활동) -> readme, wiki Home 및 Diary 정리
+  - 참여커뮤니티 소개(역할 및 참여활동) -> CockroachDB LAB 조사하고 readme 혹은 wiki Home에 내용 추가
+- `serin16`
+  - 활동 시 주요 이슈 및 해결사항 -> Issue 및 wiki Diary 정리
+- 참여커뮤니티 CockroachDB LAB 조사는 공동으로 수행
+
 ***
 ## 2018-12-09 (Sun)
 > 번역
