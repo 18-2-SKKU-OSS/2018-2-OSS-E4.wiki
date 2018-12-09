@@ -6,7 +6,7 @@
 #### [팀원]  
 김태은/ Taeeunn / xodms8713@gmail.com  
 
-> ####한 일####
+> #### 한 일 ####
  
   - Readme 작성 
   - 원본 프로젝트 issue에 comment 달아 issue 올린 사람에게 star를 받음 (https://github.com/cockroachdb/docs/issues/4053)
