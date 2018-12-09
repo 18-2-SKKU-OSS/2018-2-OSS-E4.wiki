@@ -24,7 +24,7 @@
 
    1. 깃허브 markdown 사용법 공부 후 readme 및 wiki home 수정
    2. 문서 목차 정리 후 wiki에 docs list page 생성하고 링크 연결
-   3. wiki에 meeting log page 생성 후 보고서 작성
+   3. wiki에 meeting log page 생성 후 11/27 실습 내용 보고서 작성
    4. CockroachDB 배경지식 공부 후 발표 준비/발표
    5. 총 7개의 매뉴얼 번역
  
