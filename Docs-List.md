@@ -156,9 +156,9 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Migrate from Postgres
 - migrate-from-postgres.md
 #### Migrate from MySQL
-- ~~migrate-from-mysql.md~~`2018-12-09, serin16`
+- [~~migrate-from-mysql.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-mysql.md)`2018-12-09, serin16`
 #### Migrate from CSV
-- ~~migrate-from-csv.md~~`2018-12-09, serin16`
+- [~~migrate-from-csv.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/migrate-from-csv.md)`2018-12-09, serin16`
 
 ### Maintain
 #### Upgrade to CockroachDB v2.1
