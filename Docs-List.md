@@ -103,7 +103,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~orchestrate-cockroachdb-with-kubernetes-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md)`2018-12-04, Taeeunn`
 - [~~orchestrate-cockroachdb-with-kubernetes.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)`2018-12-06, Taeeunn`
 ##### Kubernetes Multi-Cluster Deployment
-- [orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md)
+- [~~orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md~~)`2018-12-09, serin16`
 ##### Kubernetes Performance Deployment
 - [kubernetes-performance.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/kubernetes-performance.md)
 ##### Docker Swarm Deployment
@@ -156,9 +156,9 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Migrate from Postgres
 - migrate-from-postgres.md
 #### Migrate from MySQL
-- migrate-from-mysql.md
+- ~~migrate-from-mysql.md~~`2018-12-09, serin16`
 #### Migrate from CSV
-- migrate-from-csv.md
+- ~~migrate-from-csv.md~~`2018-12-09, serin16`
 
 ### Maintain
 #### Upgrade to CockroachDB v2.1
