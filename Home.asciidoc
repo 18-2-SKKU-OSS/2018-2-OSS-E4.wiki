@@ -1,7 +1,7 @@
 ## Welcome to the 2018-2-OSS-E4 wiki!!  
 
 #### [팀장]
-양주원 / melrose98 / melrose98@naver.com  
+#### `양주원, melrose98` melrose98@naver.com 
 
 #### [팀원]  
 #### `김태은, Taeeunn` xodms8713@gmail.com  
@@ -17,17 +17,18 @@
    9. 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
   
 
-신세린/ serin16 / inde3395@gmail.com 
+#### `신세린, serin16` inde3395@gmail.com
  
-유지수 / RyouJisu / alji7@naver.com  
+
+#### `유지수, RyouJisu` alji7@naver.com 
 
    1. 깃허브 markdown 사용법 공부 후 readme 및 wiki home 수정
    2. 문서 목차 정리 후 wiki에 docs list page 생성하고 링크 연결
    3. wiki에 meeting log page 생성 후 보고서 작성
    4. CockroachDB 배경지식 공부 후 발표 준비/발표
    5. 총 7개의 매뉴얼 번역
-
-최성영/ tjddud3345 / tjddud3345@naver.com  
+ 
+#### `최성영, tjddud3345` tjddud3345@naver.com 
 
 ***
 
