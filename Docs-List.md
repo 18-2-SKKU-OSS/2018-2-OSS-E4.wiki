@@ -44,9 +44,9 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Clojure
 - [~~build-a-clojure-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-clojure-app-with-cockroachdb.md)`2018-12-08, melrose98`
 ##### PHP
-- [build-a-php-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-php-app-with-cockroachdb.md)
+- [~~build-a-php-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-php-app-with-cockroachdb.md)`2018-12-09, melrose98`
 ##### Rust
-- [build-a-rust-app-with-cockroachdb.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-rust-app-with-cockroachdb.md)
+- [~~build-a-rust-app-with-cockroachdb.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/build-a-rust-app-with-cockroachdb.md)`2018-12-09, melrose98`
 
 ### Explore Features
 
