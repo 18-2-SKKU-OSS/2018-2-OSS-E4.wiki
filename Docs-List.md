@@ -103,9 +103,9 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~orchestrate-cockroachdb-with-kubernetes-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-insecure.md)`2018-12-04, Taeeunn`
 - [~~orchestrate-cockroachdb-with-kubernetes.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes.md)`2018-12-06, Taeeunn`
 ##### Kubernetes Multi-Cluster Deployment
-- [~~orchestrate-cockroachdb-with-kubernetes-multi-cluster.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md~~)`2018-12-09, serin16`
+- [~~orchestrate-cockroachdb-with-kubernetes-multi-cluster.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-kubernetes-multi-cluster.md)`2018-12-09, serin16`
 ##### Kubernetes Performance Deployment
-- [kubernetes-performance.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/kubernetes-performance.md)
+- [~~kubernetes-performance.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/kubernetes-performance.md)`2018-12-09, RyouJisu`
 ##### Docker Swarm Deployment
 - [~~orchestrate-cockroachdb-with-docker-swarm-insecure.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm-insecure.md) `2018-12-05, tjddud3345`
 - [~~orchestrate-cockroachdb-with-docker-swarm.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/orchestrate-cockroachdb-with-docker-swarm.md) `2018-12-06, tjddud3345`
