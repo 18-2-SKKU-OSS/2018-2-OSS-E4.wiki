@@ -134,7 +134,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 - [~~performance-benchmarking-with-tpc-c.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-benchmarking-with-tpc-c.md)`2018-12-07, Taeeunn`
 
 #### Performance Tuning
-- [performance-tuning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-tuning.md)
+- [~~performance-tuning.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-tuning.md)`2018-12-10, serin16`
 
 #### Enterprise Features
 ##### Request an Enterprise License
