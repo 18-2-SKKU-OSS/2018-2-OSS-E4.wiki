@@ -21,9 +21,7 @@
    3. 원본 프로젝트 issue에 comment 달아 issue 올린 사람에게 star를 받음 (https://github.com/cockroachdb/docs/issues/4053)
    4. wiki에 diary page를 생성 (매일 한 활동 기록용)
    5. project를 생성하여 issue 관리
-   6. 학생들의 번역 commit과 issue를 검토하여 틀린사항(오타, 번역 덜 된 부분)이 있는지 확인함.  
-
-        (새로운 issue를 올려 수정하도록 함)
+   6. 학생들의 번역 commit과 issue를 검토하여 틀린사항(오타, 번역 덜 된 부분)이 있는지 확인함. (새로운 issue를 올려 수정하도록 함)
    7. meeting log page에 12/4 실습 내용 보고서 작성
    8. wordpress 정적 페이지 관리
    9. 총 33개의 메뉴얼 번역 (목록은 wiki diary, docs list에서 확인)
