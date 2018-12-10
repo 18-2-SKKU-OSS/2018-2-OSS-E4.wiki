@@ -300,7 +300,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 1. Team wordpress 정적 페이지 업데이트 완료 https://melrose98.wordpress.com
 2. Readme 링크 연결 부분 수정. 
 
-
+***
 ## 2018-12-10 (Mon)
 > 번역
 
