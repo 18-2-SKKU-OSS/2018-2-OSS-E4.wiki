@@ -317,8 +317,8 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `melrose98`
 
 1. <hueypark/docs> (https://github.com/hueypark/docs)에 pull-request 완료
-![pullreq](https://user-images.githu
-https://github.com/hueypark/docs/pull/1busercontent.com/41355862/49741659-39f18600-fcda-11e8-8dc0-02425570f3b7.PNG)
+https://github.com/hueypark/docs/pull/1
+![pullreq](https://user-images.githubusercontent.com/41355862/49741659-39f18600-fcda-11e8-8dc0-02425570f3b7.PNG)
 2. 원본 프로젝트인 <cockroachdb/docs> (https://github.com/cockroachdb/docs)에 오류 수정 관련 issue 열기 완료
 https://github.com/cockroachdb/docs/issues/4140
 ![issue](https://user-images.githubusercontent.com/41355862/49741644-3231e180-fcda-11e8-9d78-27cae59af729.PNG)
