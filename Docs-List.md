@@ -178,7 +178,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Diagnostics Reporting
 - [~~diagnostics-reporting.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/rdiagnostics-reporting.md)`2018-12-11, serin16`
 #### SQL Audit Logging (Experimental)
-- sql-audit-logging.md
+- [~~sql-audit-logging.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/sql-audit-logging.md)`2018-12-11, serin16`
 
 ### Troubleshoot
 #### Overview
