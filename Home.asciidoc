@@ -51,8 +51,5 @@
 ***
 
 ## About Project
-- Clone files from <CockroachDB/docs> (https://github.com/cockroachdb/docs)
-- Pull-request to <CockroachDB/docs>-"translate-ko"branch (https://github.com/hueypark/docs/tree/translate-ko)
-
-**수정사항
+- Repository forked from <hueypark/docs> (https://github.com/18-2-SKKU-OSS/docs)
 - Clone files from & Pull-request to <hueypark/docs> (https://github.com/hueypark/docs)
