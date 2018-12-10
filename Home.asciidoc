@@ -3,6 +3,15 @@
 #### [팀장]
 #### `양주원, melrose98` melrose98@naver.com 
 
+   1. 원본 프로젝트 clone 및 팀 repository 생성
+   2. 팀 repository에 push 및 <hueypark/docs> fork 완료
+   3. CockroachDB 배경지식 공부
+   4. 일부 commit한 내용이나 issue 오탈자 및 수정사항 검토, 수정
+   5. 10/02, 10/30 실습 내용 보고서 작성
+   6. wordpress 게시글 작성
+   7. 번역한 파일 업로드 및 pull-request 요청
+   8. 총 14개의 메뉴얼 번역
+
 #### [팀원]  
 #### `김태은, Taeeunn` xodms8713@gmail.com  
  
@@ -44,3 +53,6 @@
 ## About Project
 - Clone files from <CockroachDB/docs> (https://github.com/cockroachdb/docs)
 - Pull-request to <CockroachDB/docs>-"translate-ko"branch (https://github.com/hueypark/docs/tree/translate-ko)
+
+**수정사항
+- Clone files from & Pull-request to <hueypark/docs> (https://github.com/hueypark/docs)
