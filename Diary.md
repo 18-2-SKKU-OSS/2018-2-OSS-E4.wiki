@@ -295,7 +295,7 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 1. pull-request 과정에서 막혀서 배운 내용을 다시 복습하면서 문제점을 알아봄.
 2. 번역한 파일 현재 repository에서 다운로드 및 18-2-SKKU-OSS/docs에 업로드 완료
-3. wordpress에 글 작성 완료
+
 
 #### `Taeeunn`
 1. Team wordpress 정적 페이지 업데이트 완료 https://melrose98.wordpress.com
@@ -315,13 +315,15 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 1. Readme 수정. (static page와 링크 연결)
 
-#### `melrose98`
 
-1. <hueypark/docs> (https://github.com/hueypark/docs)에 pull-request 완료
+<hueypark/docs>(https://github.com/hueypark/docs)에 pull-request 완료
 https://github.com/hueypark/docs/pull/1
 ![pullreq](https://user-images.githubusercontent.com/41355862/49741659-39f18600-fcda-11e8-8dc0-02425570f3b7.PNG)
-2. 원본 프로젝트인 <cockroachdb/docs> (https://github.com/cockroachdb/docs)에 오류 수정 관련 issue 열기 완료
+
+
+#### `melrose98`
 
 https://github.com/cockroachdb/docs/issues/4140
 ![issue](https://user-images.githubusercontent.com/41355862/49741644-3231e180-fcda-11e8-9d78-27cae59af729.PNG)
-3. wordpress에 글 작성 완료
+1. 원본 프로젝트인 <cockroachdb/docs> (https://github.com/cockroachdb/docs)에 오류 수정 관련 issue 열기 완료
+2. wordpress에 글 작성 완료
