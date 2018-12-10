@@ -34,7 +34,7 @@
    2. 문서 목차 정리 참여
    3. 발표 준비/발표 (CockroachDB 소개 자료 조사 및 활동 시 주요 issue 및 해결 사항 발표)
    4. Cockroach DB 공부 후 readme 내용 추가 및 수정
-   5. 총 9개의 매뉴얼 번역
+   5. 총 10개의 매뉴얼 번역
 
 #### `유지수, RyouJisu` alji7@naver.com 
 
