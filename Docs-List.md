@@ -166,7 +166,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Manage Long-Running Queries
 - [~~manage-long-running-queries.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manage-long-running-queries.md)`2018-12-10, Taeeunn`
 #### Decommission Nodes
-- remove-nodes.md
+- [~~remove-nodes.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/remove-nodes.md)`2018-12-10, serin16`
 #### Import Data
 - import-data.md
 #### Back up and Restore Data
