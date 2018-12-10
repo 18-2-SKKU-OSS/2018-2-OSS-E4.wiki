@@ -293,7 +293,8 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 #### `melrose98`
 
-1. pull-request (진행중)
+1. pull-request 과정에서 막혀서 배운 내용을 다시 복습하면서 문제점을 알아봄.
+2. wordpress에 글 작성 완료
 
 #### `Taeeunn`
 1. Team wordpress 정적 페이지 업데이트 완료 https://melrose98.wordpress.com
