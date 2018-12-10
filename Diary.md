@@ -311,15 +311,13 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 > 기타
 
-#### `Taeeunn` 
-
-1. Readme 수정. (static page와 링크 연결)
-
-
 <hueypark/docs>(https://github.com/hueypark/docs)에 pull-request 완료
 https://github.com/hueypark/docs/pull/1
 ![pullreq](https://user-images.githubusercontent.com/41355862/49741659-39f18600-fcda-11e8-8dc0-02425570f3b7.PNG)
 
+#### `Taeeunn` 
+
+1. Readme 수정. (static page와 링크 연결)
 
 #### `melrose98`
 
