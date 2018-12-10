@@ -172,7 +172,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Back up and Restore Data
 - [~~backup-and-restore.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/backup-and-restore.md)`2018-12-11, serin16`
 #### Create a File Server for IMPORT/BACKUP
-- create-a-file-server.md
+- [~~create-a-file-server.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-a-file-server.md)`2018-12-11, serin16`
 #### Rotate Security Certificates
 - rotate-certificates.md 
 #### Diagnostics Reporting
