@@ -164,7 +164,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Upgrade to CockroachDB v2.1
 - [upgrade-cockroach-version.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/upgrade-cockroach-version.md)
 #### Manage Long-Running Queries
-- [manage-long-running-queries.md ](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manage-long-running-queries.md )
+- [~~manage-long-running-queries.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manage-long-running-queries.md)`2018-12-10, Taeeunn`
 #### Decommission Nodes
 - remove-nodes.md
 #### Import Data
