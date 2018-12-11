@@ -39,11 +39,14 @@
 
 #### `유지수, RyouJisu` alji7@naver.com 
 
-   1. 깃허브 markdown 사용법 공부 후 readme 및 wiki home 수정
-   2. 문서 목차 정리 후 wiki에 docs list page 생성하고 링크 연결
-   3. wiki에 meeting log page 생성 후 11/27 실습 내용 보고서 작성
-   4. CockroachDB 배경지식 공부 후 발표 준비/발표
-   5. 총 7개의 매뉴얼 번역
+   1. CockroachDB 배경지식(CockroachDB 프로젝트의 목표와 발전 과정, 성과 등) 공부
+   2. 깃허브 markdown 사용법 공부
+   3. 전체 문서 목차 정리
+   4. wiki에 docs list page 및 meeting log page 생성
+   5. readme 및 wiki home 수정
+   6. 11/27 실습 내용 보고서 작성
+   7. 발표 준비/발표 (팀원 및 CockroachDB 프로젝트 소개)
+   8. 총 8개의 매뉴얼 번역
  
 #### `최성영, tjddud3345` tjddud3345@naver.com 
 
