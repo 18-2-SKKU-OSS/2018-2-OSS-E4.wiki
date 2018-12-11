@@ -3,7 +3,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 
 # COCKROACHDB
 
-## GUIEDS
+## GUIDES
 
 ### Get Started
 
