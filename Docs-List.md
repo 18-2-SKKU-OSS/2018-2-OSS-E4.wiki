@@ -168,7 +168,8 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 #### Decommission Nodes
 - [~~remove-nodes.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/remove-nodes.md)`2018-12-10, serin16`
 #### Import Data
-- import-data.md
+- [~~import-data.md~~]`migration-overview.md로 연결되며 문서 내용 없음`
+- (이는 원본 프로젝트 문서 및 웹페이지에서 동일)
 #### Back up and Restore Data
 - [~~backup-and-restore.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/backup-and-restore.md)`2018-12-11, serin16`
 #### Create a File Server for IMPORT/BACKUP
