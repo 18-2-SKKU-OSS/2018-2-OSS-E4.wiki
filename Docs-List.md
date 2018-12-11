@@ -148,7 +148,7 @@ From CockroachDB Docs (https://www.cockroachlabs.com/docs/stable/)
 ##### Encryption at Rest
 - [~~encryption.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/encryption.md) `2018-12-08, Taeeunn`
 ##### Change Data Capture (Enterprise)
-- [change-data-capture.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/change-data-capture.md)
+- [~~change-data-capture.md~~](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/change-data-capture.md) `2018-12-11, RyouJisu`
 
 ### Migrate
 #### Migration Overview
