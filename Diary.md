@@ -344,7 +344,8 @@ https://github.com/cockroachdb/docs/issues/4140
 4. [diagnostics-reporting.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/rdiagnostics-reporting.md) 번역 완료
 5. [sql-audit-logging.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/sql-audit-logging.md) 번역 완료
 
-
+#### `RyouJisu`
+1. [change-data-capture.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/change-data-capture.md) 번역 완료
 
 
 
