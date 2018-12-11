@@ -308,6 +308,9 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 #### `Taeeunn` 
 1. [manage-long-running-queries.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/manage-long-running-queries.md) 번역완료
 2. [upgrade-cockroach-version.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/upgrade-cockroach-version.md) 번역완료
+#### `serin16`
+1. [performance-tuning.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/performance-tuning.md) 번역완료
+2. [remove-nodes.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/remove-nodes.md) 번역완료
 
 > 기타
 
@@ -325,3 +328,23 @@ https://github.com/cockroachdb/docs/issues/4140
 ![issue](https://user-images.githubusercontent.com/41355862/49741644-3231e180-fcda-11e8-9d78-27cae59af729.PNG)
 1. 원본 프로젝트인 [cockroachdb/docs](https://github.com/cockroachdb/docs)에 오류 수정 관련 issue 열기 완료
 2. wordpress에 글 작성 완료
+
+#### `serin16`
+
+1.  Readme 수정. (CocroachDB 설명 수정 및 추가, 부가 설명에 대한 링크 연결)
+
+***
+## 2018-12-11 (Tue)
+> 번역
+
+#### `serin16`
+1. [backup-and-restore.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/backup-and-restore.md) 번역 완료
+2. [create-a-file-server.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/create-a-file-server.md) 번역 완료
+3. [rotate-certificates.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/rotate-certificates.md) 번역 완료
+4. [diagnostics-reporting.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/rdiagnostics-reporting.md) 번역 완료
+5. [sql-audit-logging.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/sql-audit-logging.md) 번역 완료
+
+
+
+
+
