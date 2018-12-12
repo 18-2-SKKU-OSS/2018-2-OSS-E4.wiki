@@ -326,7 +326,9 @@ https://github.com/hueypark/docs/pull/1
 
 https://github.com/cockroachdb/docs/issues/4140
 ![issue](https://user-images.githubusercontent.com/41355862/49741644-3231e180-fcda-11e8-9d78-27cae59af729.PNG)
-1. 원본 프로젝트인 [cockroachdb/docs](https://github.com/cockroachdb/docs)에 오류 수정 관련 issue 열기 완료
+1. 원본 프로젝트인 [cockroachdb/docs](https://github.com/cockroachdb/docs)에 오류 수정 관련 issue를 열었고, 오류를 수정하겠다는 답변을 받음.
+![image](https://user-images.githubusercontent.com/41355862/49884082-68589800-fe77-11e8-9fb3-f460bb7b7115.png)
+
 2. wordpress에 글 작성 완료
 
 #### `serin16`
