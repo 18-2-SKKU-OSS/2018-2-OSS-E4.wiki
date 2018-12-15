@@ -314,9 +314,9 @@ Project탭에 현재 진행중인(in Progress), 진행완료한(Done) 번역 목
 
 > 기타
 
-[hueypark/docs](https://github.com/hueypark/docs)에 pull-request 완료
+[hueypark/docs](https://github.com/hueypark/docs)에 pull-request 완료하였고, pull-request를 받아주셨음.
 https://github.com/hueypark/docs/pull/1
-![pullreq](https://user-images.githubusercontent.com/41355862/49741659-39f18600-fcda-11e8-8dc0-02425570f3b7.PNG)
+![image](https://user-images.githubusercontent.com/41355862/50041828-6de3f700-009e-11e9-88d0-40bc4d66a85d.png)
 
 #### `Taeeunn` 
 
@@ -348,6 +348,5 @@ https://github.com/cockroachdb/docs/issues/4140
 
 #### `RyouJisu`
 1. [change-data-capture.md](https://github.com/18-2-SKKU-OSS/2018-2-OSS-E4/blob/master/docs/v2.1/change-data-capture.md) 번역 완료
-
 
 
